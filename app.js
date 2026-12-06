@@ -934,7 +934,7 @@
 
       <div class="city-meta-grid">
         <div class="city-meta-box">
-          <span class="city-meta-label">都市人口目安</span>
+          <span class="city-meta-label">常住人口（2023年末）</span>
           <span class="city-meta-val">${escHtml(city.population)}</span>
         </div>
         <div class="city-meta-box">
