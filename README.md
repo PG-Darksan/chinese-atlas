@@ -2,7 +2,7 @@
 
 日本人が中国語（普通話）を楽しく体系的に学びながら、中国の豊かな伝統文化・食・歴史王朝・現代社会・主要12都市の魅力まで一冊で探索できる Web 学習サイトです。
 
-- **公開URL（GitHub Pages）**: https://pg-darksan.github.io/chinese-atlas/
+- **公開URL（GitHub Pages）**: https://chinese-atlas.hisator-notebook.com/
 
 ## 主な収録コンテンツ
 
