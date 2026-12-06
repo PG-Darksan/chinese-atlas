@@ -141,7 +141,7 @@
   function speakZh(text, rate = 0.96, triggerBtn = null) {
     if (!text) return;
     if (!("speechSynthesis" in window)) {
-      showToast("お使いのブラウザは音声読み上げに非対応です（四声ピッチ音は利用可能です）。");
+      showToast("お使いのブラウザは音声読み上げに非対応（四声ピッチ音は利用可能）");
       return;
     }
     try {
@@ -164,7 +164,7 @@
 
       window.speechSynthesis.speak(utter);
     } catch (_) {
-      showToast("音声の再生に失敗しました。ブラウザの音声設定をご確認ください。");
+      showToast("音声の再生に失敗。ブラウザの音声設定を確認");
     }
   }
 
@@ -419,7 +419,7 @@
     });
 
     if (list.length === 0) {
-      grid.innerHTML = `<div class="panel-card" style="grid-column:1/-1; text-align:center;">該当するフレーズがありません。検索条件またはフィルターを変更してください。</div>`;
+      grid.innerHTML = `<div class="panel-card" style="grid-column:1/-1; text-align:center;">該当するフレーズがない。検索条件またはフィルターを変更</div>`;
       return;
     }
 
@@ -551,7 +551,7 @@
     });
 
     if (list.length === 0) {
-      grid.innerHTML = `<div class="panel-card" style="grid-column:1/-1; text-align:center;">該当する同形異義語が見つかりませんでした。</div>`;
+      grid.innerHTML = `<div class="panel-card" style="grid-column:1/-1; text-align:center;">該当する同形異義語がない</div>`;
       return;
     }
 
@@ -1046,16 +1046,16 @@
     if (state.quizIndex >= total) {
       const pct = Math.round((state.quizScore / total) * 100);
       let rank = "入門チャレンジャー（加油！）";
-      let msg = "まずは四声ラボや同形異義語を見ながら再挑戦してみましょう！";
+      let msg = "四声ラボや同形異義語を見直して再挑戦";
       if (pct === 100) {
         rank = "華語・中華マスター（太棒了！）";
-        msg = "全問正解！発音・語彙・中国文化・都市知識のすべてが素晴らしいレベルです。";
+        msg = "全問正解。発音・語彙・中国文化・都市知識がすべて高水準";
       } else if (pct >= 80) {
         rank = "中華通エキスパート（非常厉害！）";
-        msg = "高い理解度です！中国旅行や現地の人との会話も自信を持って楽しめます。";
+        msg = "理解度が高い。中国旅行や現地の人との会話にも自信を持てる";
       } else if (pct >= 60) {
         rank = "順調なステップアップ（不错！）";
-        msg = "基礎がしっかり身についています。間違えた設問の解説を振り返るとさらに伸びます。";
+        msg = "基礎が身についている。間違えた設問の解説を見直すとさらに伸びる";
       }
 
       if (!state.bestQuiz || pct > state.bestQuiz.pct || (pct === state.bestQuiz.pct && state.quizScore > state.bestQuiz.score)) {
