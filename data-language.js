@@ -993,7 +993,7 @@ window.CHINESE_LANG_DATA = {
       danger: "要注意 ★★★",
       jpMeaning: "自分の女の子ども",
       zhMeaning: "母親・おかあさん",
-      fix: "中国語で「娘（むすめ）」は「女儿 (nǚ'ér)」。「新娘 (xīnniáng)」は花嫁を指します。"
+      fix: "中国語で「娘（むすめ）」は「女儿 (nǚ'ér)」。「新娘 (xīnniáng)」は花嫁を指す"
     },
     {
       zh: "老婆",
@@ -1119,7 +1119,7 @@ window.CHINESE_LANG_DATA = {
       danger: "要注意 ★",
       jpMeaning: "上手・スキルが高い",
       zhMeaning: "得意満面・うぬぼれる",
-      fix: "「〜が得意です」は「擅长 (shàncháng)」を使います。「得意」は少し自慢げなニュアンスになります。"
+      fix: "「〜が得意です」は「擅长 (shàncháng)」を使う。「得意」は少し自慢げなニュアンスになる"
     },
     {
       zh: "免费",
